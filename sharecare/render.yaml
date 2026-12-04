@@ -1,0 +1,16 @@
+# One-click deploy on Render (https://render.com). Needs a plan with a persistent disk.
+services:
+  - type: web
+    name: sharecare
+    runtime: docker
+    plan: starter
+    healthCheckPath: /healthz
+    disk: { name: sharecare-data, mountPath: /data, sizeGB: 1 }
+    envVars:
+      - { key: BASE_URL, sync: false }
+      - { key: ADMIN_EMAIL, sync: false }
+      - { key: ADMIN_PASSWORD, sync: false }
+      - { key: SMTP_HOST, sync: false }
+      - { key: SMTP_USER, sync: false }
+      - { key: SMTP_PASS, sync: false }
+      - { key: SMTP_FROM, sync: false }

@@ -1,0 +1,25 @@
+{
+  "name": "sharecare",
+  "version": "2.0.0",
+  "description": "ShareCare: a full-stack donation platform that connects people with spare items to verified orphanages, schools and care homes. Node.js + SQLite, zero dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test test/flow.test.js test/migration.test.js test/mail.test.js",
+    "reset": "node scripts/reset.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "keywords": [
+    "donation",
+    "charity",
+    "nodejs",
+    "sqlite",
+    "full-stack",
+    "no-dependencies",
+    "vanilla-js"
+  ],
+  "license": "MIT"
+}
