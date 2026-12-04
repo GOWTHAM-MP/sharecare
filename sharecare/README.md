@@ -51,8 +51,8 @@ Giving things away should be easy, safe and trusted. Most donation groups run on
 Needs **Node.js 22.13 or newer**. There is nothing to install.
 
 ```bash
-git clone <your-repo-url> sharecare
-cd sharecare
+git clone https://github.com/GOWTHAM-MP/sharecare.git sharecare-repo
+cd sharecare-repo/sharecare
 npm start
 
 Open <http://localhost:3000>. A demo database is created on first run.
